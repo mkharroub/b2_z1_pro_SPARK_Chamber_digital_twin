@@ -1,0 +1,151 @@
+{
+  "candidate_reports": [
+    {
+      "bounds_max": [
+        14.161612510681152,
+        6.681087017059326,
+        2.8553481101989746
+      ],
+      "bounds_min": [
+        0.8252125978469849,
+        -1.1770565509796143,
+        -1.060042381286621
+      ],
+      "extents": [
+        13.336399912834167,
+        7.85814356803894,
+        3.9153904914855957
+      ],
+      "has_vertex_colors": true,
+      "has_vertex_normals": true,
+      "mesh": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_light_v001.ply",
+      "mesh_sha256": "4170ee1c8c06bc6bb75dee64bc77724598b6dbe2c0107cdbdb666696cd48d23b",
+      "mesh_size_bytes": 19786411,
+      "name": "light",
+      "parameters": {
+        "bounds_crop": "exact cleaned-source axis-aligned bounds",
+        "color_neighbors": 4,
+        "density_quantile": 0.02,
+        "normal_neighbors": 20,
+        "poisson_depth": 9,
+        "poisson_scale": 1.05,
+        "support_distance_m": 0.05,
+        "target_triangles": 500000,
+        "tiny_component_rule": "remove only if both <100 triangles and <0.0025 m2",
+        "voxel_m": 0.025
+      },
+      "processed_point_cloud": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/processed/sparkchamber_light_points_v001.ply",
+      "processed_point_cloud_size_bytes": 27342284,
+      "topology": {
+        "boundary_edges": 22547,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "nonmanifold_edges": 0,
+        "orientable": false,
+        "vertex_manifold": false,
+        "watertight": false
+      },
+      "triangles": 499841,
+      "vertices": 260552
+    },
+    {
+      "bounds_max": [
+        14.161375999450684,
+        6.704738140106201,
+        2.8556642532348633
+      ],
+      "bounds_min": [
+        0.824974775314331,
+        -1.1774837970733643,
+        -1.0641145706176758
+      ],
+      "extents": [
+        13.336401224136353,
+        7.882221937179565,
+        3.919778823852539
+      ],
+      "has_vertex_colors": true,
+      "has_vertex_normals": true,
+      "mesh": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_balanced_v001.ply",
+      "mesh_sha256": "80283d1e273537a8ff87350fd99389fc57efc26b8ec9c86cbca03f26bfeebb0c",
+      "mesh_size_bytes": 47178188,
+      "name": "balanced",
+      "parameters": {
+        "bounds_crop": "exact cleaned-source axis-aligned bounds",
+        "color_neighbors": 4,
+        "density_quantile": 0.015,
+        "normal_neighbors": 24,
+        "poisson_depth": 10,
+        "poisson_scale": 1.05,
+        "support_distance_m": 0.03,
+        "target_triangles": 1200000,
+        "tiny_component_rule": "remove only if both <100 triangles and <0.0025 m2",
+        "voxel_m": 0.015
+      },
+      "processed_point_cloud": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/processed/sparkchamber_balanced_points_v001.ply",
+      "processed_point_cloud_size_bytes": 68421714,
+      "topology": {
+        "boundary_edges": 41166,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "nonmanifold_edges": 0,
+        "orientable": false,
+        "vertex_manifold": false,
+        "watertight": false
+      },
+      "triangles": 1199744,
+      "vertices": 619239
+    },
+    {
+      "bounds_max": [
+        14.162540435791016,
+        6.717382907867432,
+        2.85537052154541
+      ],
+      "bounds_min": [
+        0.8249660134315491,
+        -1.177363634109497,
+        -1.060603141784668
+      ],
+      "extents": [
+        13.337574422359467,
+        7.894746541976929,
+        3.915973663330078
+      ],
+      "has_vertex_colors": true,
+      "has_vertex_normals": true,
+      "mesh": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_detail_v001.ply",
+      "mesh_sha256": "af04ec6021d47bee21d4ecbc4a614327d3890491147ba731f2d85e7ce8b811ba",
+      "mesh_size_bytes": 97636130,
+      "name": "detail",
+      "parameters": {
+        "bounds_crop": "exact cleaned-source axis-aligned bounds",
+        "color_neighbors": 4,
+        "density_quantile": 0.01,
+        "normal_neighbors": 30,
+        "poisson_depth": 11,
+        "poisson_scale": 1.05,
+        "support_distance_m": 0.02,
+        "target_triangles": 2500000,
+        "tiny_component_rule": "remove only if both <100 triangles and <0.0025 m2",
+        "voxel_m": 0.01
+      },
+      "processed_point_cloud": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/processed/sparkchamber_detail_points_v001.ply",
+      "processed_point_cloud_size_bytes": 136685112,
+      "topology": {
+        "boundary_edges": 58014,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "nonmanifold_edges": 0,
+        "orientable": true,
+        "vertex_manifold": false,
+        "watertight": false
+      },
+      "triangles": 2499814,
+      "vertices": 1277220
+    }
+  ],
+  "schema": "spark_navvis_mesh_candidates_v1",
+  "source": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/pointclouds/raw/sparkchamber_ply.ply",
+  "source_sha256": "174fc7151e8bdc290c5d787b1967a5d3c98327d4a34fc91e92b7fd5214b22280"
+}

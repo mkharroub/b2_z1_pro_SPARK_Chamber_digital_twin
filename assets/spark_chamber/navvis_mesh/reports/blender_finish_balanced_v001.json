@@ -1,0 +1,51 @@
+{
+  "blend": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/blender/SPARK_NavVis_chamber_visual_v001.blend",
+  "blend_sha256": "26f3232893f54f28042d3e21f61dd39e19bbdfcc37aee9913626fbf359f18faf",
+  "blend_size_bytes": 45177815,
+  "collision_authored": false,
+  "disconnected_fragment_policy": "No Blender removal: source pipeline already removed only components with both <100 triangles and <0.0025 m2.",
+  "elapsed_seconds": 4.186099078971893,
+  "glb": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/glb/SPARK_NavVis_chamber_visual_v001.glb",
+  "glb_coordinate_convention": "standard glTF Y-up; Isaac conversion validated in composed Z-up coordinates",
+  "glb_sha256": "16c45cf0a04d86e7aa17e106bf5b3cba53174464aa0d13ee763c24e1a4caa139",
+  "glb_size_bytes": 36697348,
+  "input": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_balanced_v001.ply",
+  "input_bounds_max": [
+    14.161375999450684,
+    6.704738140106201,
+    2.8556642532348633
+  ],
+  "input_bounds_min": [
+    0.824974775314331,
+    -1.1774837970733643,
+    -1.0641145706176758
+  ],
+  "input_sha256": "80283d1e273537a8ff87350fd99389fc57efc26b8ec9c86cbca03f26bfeebb0c",
+  "material": {
+    "metallic": 0.0,
+    "roughness": 0.92,
+    "vertex_color_driven": true
+  },
+  "merge_distance_m": 1e-05,
+  "merged_vertices": 0,
+  "normals_recalculated": true,
+  "object_name": "SPARK_NavVis_chamber_visual_v001",
+  "output_bounds_max": [
+    14.161375999450684,
+    6.704738140106201,
+    2.8556642532348633
+  ],
+  "output_bounds_min": [
+    0.824974775314331,
+    -1.1774837970733643,
+    -1.0641145706176758
+  ],
+  "scene_units": "metres",
+  "schema": "spark_navvis_blender_finish_v1",
+  "triangles_after": 1199744,
+  "triangles_before": 1199744,
+  "vertex_color_attribute": "Col",
+  "vertices_after": 619239,
+  "vertices_before": 619239,
+  "visual_only": true
+}

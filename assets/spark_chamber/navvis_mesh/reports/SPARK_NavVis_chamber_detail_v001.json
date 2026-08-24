@@ -1,0 +1,101 @@
+{
+  "collision_authored": false,
+  "elapsed_seconds": 344.3003333641682,
+  "final_process_rss_bytes": 10668855296,
+  "name": "detail",
+  "output": {
+    "bounds_max": [
+      14.162540435791016,
+      6.717382907867432,
+      2.85537052154541
+    ],
+    "bounds_min": [
+      0.8249660134315491,
+      -1.177363634109497,
+      -1.060603141784668
+    ],
+    "extents": [
+      13.337574422359467,
+      7.894746541976929,
+      3.915973663330078
+    ],
+    "has_vertex_colors": true,
+    "has_vertex_normals": true,
+    "mesh": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_detail_v001.ply",
+    "mesh_sha256": "af04ec6021d47bee21d4ecbc4a614327d3890491147ba731f2d85e7ce8b811ba",
+    "mesh_size_bytes": 97636130,
+    "processed_point_cloud": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/processed/sparkchamber_detail_points_v001.ply",
+    "processed_point_cloud_size_bytes": 136685112,
+    "topology": {
+      "boundary_edges": 58014,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "nonmanifold_edges": 0,
+      "orientable": true,
+      "vertex_manifold": false,
+      "watertight": false
+    },
+    "triangles": 2499814,
+    "vertices": 1277220
+  },
+  "parameters": {
+    "bounds_crop": "exact cleaned-source axis-aligned bounds",
+    "color_neighbors": 4,
+    "density_quantile": 0.01,
+    "normal_neighbors": 30,
+    "poisson_depth": 11,
+    "poisson_scale": 1.05,
+    "support_distance_m": 0.02,
+    "target_triangles": 2500000,
+    "tiny_component_rule": "remove only if both <100 triangles and <0.0025 m2",
+    "voxel_m": 0.01
+  },
+  "peak_process_rss_note": "not sampled continuously",
+  "preprocessing": {
+    "authored_normals_normalized": true,
+    "component_count": 118,
+    "consistent_tangent_plane_neighbors": 30,
+    "downsampled_points": 2680095,
+    "global_normal_flip_to_match_authored_majority": true,
+    "kept_components": 22,
+    "kept_points": 2722593,
+    "local_normal_flip_fraction": 0.0841630613840181,
+    "minimum_component_points": 30,
+    "orientation_seconds": 99.42708617495373,
+    "recenter_translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "removed_components": 96,
+    "removed_points": 902,
+    "source_points_after_component_filter": 2722593,
+    "voxel_m": 0.03
+  },
+  "reconstruction": {
+    "after_bounds_crop_triangles": 13677089,
+    "after_bounds_crop_vertices": 6850713,
+    "after_density_prune_triangles": 13709710,
+    "after_density_prune_vertices": 6865382,
+    "component_cleanup": {
+      "component_count_before": 1573,
+      "largest_component_area_m2": 273.47064178675464,
+      "largest_component_triangles": 12764043,
+      "tiny_components_removed": 1476,
+      "triangles_removed": 15199
+    },
+    "density_quantile": 0.01,
+    "low_density_vertices_removed": 64512,
+    "orientation_independent_duplicate_triangles_removed": 22,
+    "poisson_seconds": 89.86324955988675,
+    "raw_density_threshold": 8.0,
+    "raw_poisson_triangles": 13856254,
+    "raw_poisson_vertices": 6929901,
+    "triangles_before_decimation": 13241303,
+    "unsupported_vertices_removed": 177151
+  },
+  "schema": "spark_navvis_mesh_candidate_v1",
+  "source": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/pointclouds/raw/sparkchamber_ply.ply",
+  "source_sha256": "174fc7151e8bdc290c5d787b1967a5d3c98327d4a34fc91e92b7fd5214b22280",
+  "visual_only": true
+}

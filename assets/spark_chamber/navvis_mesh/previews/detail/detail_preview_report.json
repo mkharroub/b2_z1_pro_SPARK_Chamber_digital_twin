@@ -1,0 +1,110 @@
+{
+  "bounds_max": [
+    14.162540435791016,
+    6.717382907867432,
+    2.85537052154541
+  ],
+  "bounds_min": [
+    0.8249660134315491,
+    -1.177363634109497,
+    -1.060603141784668
+  ],
+  "color_attribute": "Col",
+  "dimensions": [
+    13.337574005126953,
+    7.894746780395508,
+    3.915973663330078
+  ],
+  "elapsed_seconds": 5.735396523028612,
+  "input": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_detail_v001.ply",
+  "label": "detail",
+  "material": {
+    "metallic": 0.0,
+    "roughness": 0.92,
+    "vertex_color_driven": true
+  },
+  "outputs": [
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/detail/detail_overall_chamber.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/detail/detail_staircase_area.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/detail/detail_pipe_equipment_area.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/detail/detail_floor_wall_intersection.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/detail/detail_oblique_close.png"
+  ],
+  "render_seconds": {
+    "floor_wall_intersection": 0.6138115050271153,
+    "oblique_close": 0.5963547800201923,
+    "overall_chamber": 1.2528866461943835,
+    "pipe_equipment_area": 0.6195530430413783,
+    "staircase_area": 0.6054904398042709
+  },
+  "schema": "spark_navvis_blender_preview_v1",
+  "triangles": 2499814,
+  "vertices": 1277220,
+  "views": {
+    "floor_wall_intersection": {
+      "lens": 50.0,
+      "location": [
+        1.6,
+        -0.7,
+        0.2
+      ],
+      "target": [
+        3.1,
+        5.4,
+        -0.65
+      ]
+    },
+    "oblique_close": {
+      "lens": 52.0,
+      "location": [
+        6.0,
+        -2.7,
+        2.7
+      ],
+      "target": [
+        10.3,
+        2.4,
+        0.2
+      ]
+    },
+    "overall_chamber": {
+      "lens": 46.0,
+      "location": [
+        7.5,
+        -8.5,
+        6.5
+      ],
+      "target": [
+        8.0,
+        3.0,
+        0.35
+      ]
+    },
+    "pipe_equipment_area": {
+      "lens": 52.0,
+      "location": [
+        8.0,
+        0.0,
+        1.8
+      ],
+      "target": [
+        12.1,
+        4.6,
+        0.45
+      ]
+    },
+    "staircase_area": {
+      "lens": 48.0,
+      "location": [
+        8.3,
+        -1.8,
+        1.55
+      ],
+      "target": [
+        11.7,
+        2.9,
+        0.25
+      ]
+    }
+  }
+}

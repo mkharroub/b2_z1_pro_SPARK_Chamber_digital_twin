@@ -1,0 +1,36 @@
+{
+  "application_update_fps_with_rgb_product": 44.95786378227749,
+  "label": "v003_detail",
+  "load_seconds": 3.7397610871121287,
+  "measure_frames": 60,
+  "memory_after_measurement": {
+    "gpu_total_mib": 32607,
+    "gpu_used_mib": 5572,
+    "process_gpu_mib": 3193
+  },
+  "memory_after_render_warmup": {
+    "gpu_total_mib": 32607,
+    "gpu_used_mib": 5572,
+    "process_gpu_mib": 3193
+  },
+  "memory_after_stage_load": {
+    "gpu_total_mib": 32607,
+    "gpu_used_mib": 5344,
+    "process_gpu_mib": 2954
+  },
+  "memory_before": {
+    "gpu_total_mib": 32607,
+    "gpu_used_mib": 4917,
+    "process_gpu_mib": 2525
+  },
+  "render_seconds": 1.334582983981818,
+  "resolution": [
+    1280,
+    720
+  ],
+  "rgb_render_product_active": true,
+  "schema": "spark_navvis_stage_benchmark_v1",
+  "stage": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003_detail.usda",
+  "stage_size_bytes": 884,
+  "warmup_frames": 20
+}

@@ -1,0 +1,51 @@
+{
+  "blend": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/blender/SPARK_NavVis_chamber_visual_light_v001.blend",
+  "blend_sha256": "8ecd672dd11426cae0f0ce35317ce59ec2c156071f8156811fe7aeccda34dd10",
+  "blend_size_bytes": 18398180,
+  "collision_authored": false,
+  "disconnected_fragment_policy": "No Blender removal: source pipeline already removed only components with both <100 triangles and <0.0025 m2.",
+  "elapsed_seconds": 2.0169133599847555,
+  "glb": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/glb/SPARK_NavVis_chamber_visual_light_v001.glb",
+  "glb_coordinate_convention": "standard glTF Y-up; Isaac conversion validated in composed Z-up coordinates",
+  "glb_sha256": "eb979ac10b34440032319d956c5e3e5373c1b5091e87c34c53d96ab0d3084bae",
+  "glb_size_bytes": 15383160,
+  "input": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_light_v001.ply",
+  "input_bounds_max": [
+    14.161612510681152,
+    6.681087017059326,
+    2.8553481101989746
+  ],
+  "input_bounds_min": [
+    0.8252125978469849,
+    -1.1770565509796143,
+    -1.060042381286621
+  ],
+  "input_sha256": "4170ee1c8c06bc6bb75dee64bc77724598b6dbe2c0107cdbdb666696cd48d23b",
+  "material": {
+    "metallic": 0.0,
+    "roughness": 0.92,
+    "vertex_color_driven": true
+  },
+  "merge_distance_m": 1e-05,
+  "merged_vertices": 0,
+  "normals_recalculated": true,
+  "object_name": "SPARK_NavVis_chamber_visual_light_v001",
+  "output_bounds_max": [
+    14.161612510681152,
+    6.681087017059326,
+    2.8553481101989746
+  ],
+  "output_bounds_min": [
+    0.8252125978469849,
+    -1.1770565509796143,
+    -1.060042381286621
+  ],
+  "scene_units": "metres",
+  "schema": "spark_navvis_blender_finish_v1",
+  "triangles_after": 499841,
+  "triangles_before": 499841,
+  "vertex_color_attribute": "Col",
+  "vertices_after": 260552,
+  "vertices_before": 260552,
+  "visual_only": true
+}

@@ -1,0 +1,98 @@
+{
+  "blend": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/blender/SPARK_NavVis_chamber_visual_v001.blend",
+  "blend_sha256": "a82b7f5c8556e9c08b96ed2a77656b4c704fbc4bd9196c4686bb68a8d6c8e8bd",
+  "color_attributes_after": [
+    [
+      "Col",
+      "POINT",
+      "FLOAT_COLOR",
+      618853
+    ]
+  ],
+  "color_attributes_before": [
+    [
+      "Col",
+      "POINT",
+      "FLOAT_COLOR",
+      619239
+    ]
+  ],
+  "glb": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/glb/SPARK_NavVis_chamber_visual_v001.glb",
+  "glb_sha256": "4ae3f7327c446bde688824559f89380bc593e62256cc2dd56b7c561ceca13377",
+  "marker_canonical_z_up_m": [
+    8.373424530029297,
+    -1.172818660736084,
+    0.16818587481975555
+  ],
+  "marker_usd_mesh_local_y_up_m": [
+    8.373424812669036,
+    0.16818587682786612,
+    1.1728186840716877
+  ],
+  "marker_world_m": [
+    -0.45122167316240824,
+    -2.9622283373564904,
+    1.226645297552703
+  ],
+  "materials_after": [
+    "SPARK_NavVis_VertexColor"
+  ],
+  "materials_before": [
+    "SPARK_NavVis_VertexColor"
+  ],
+  "mesh_after": {
+    "bounds": [
+      [
+        0.824974775314331,
+        -1.1774837970733643,
+        -1.0641145706176758
+      ],
+      [
+        14.161375999450684,
+        6.704738140106201,
+        2.8556642532348633
+      ]
+    ],
+    "triangles": 1199071,
+    "vertices": 618853
+  },
+  "mesh_before": {
+    "bounds": [
+      [
+        0.824974775314331,
+        -1.1774837970733643,
+        -1.0641145706176758
+      ],
+      [
+        14.161375999450684,
+        6.704738140106201,
+        2.8556642532348633
+      ]
+    ],
+    "triangles": 1199744,
+    "vertices": 619239
+  },
+  "removed_component": {
+    "bounds_max_m": [
+      8.437981605529785,
+      -1.0942955017089844,
+      0.4852604866027832
+    ],
+    "bounds_min_m": [
+      8.300271034240723,
+      -1.1774837970733643,
+      -0.21778059005737305
+    ],
+    "centroid_m": [
+      8.381748686182684,
+      -1.146462562170671,
+      0.09481646699608916
+    ],
+    "nearest_vertex_distance_to_marker_m": 0.02518979154118924,
+    "second_nearest_component_distance_to_marker_m": 1.1959206393402617,
+    "triangles": 673,
+    "vertices": 386
+  },
+  "schema": "spark_navvis_marked_component_cleanup_v1",
+  "visual_only": true
+}

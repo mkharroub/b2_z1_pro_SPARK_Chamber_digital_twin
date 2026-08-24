@@ -1,0 +1,70 @@
+{
+  "candidate_report": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/reports/SPARK_NavVis_chamber_detail_v001.json",
+  "expected_bounds_max": [
+    14.162540435791016,
+    6.717382907867432,
+    2.85537052154541
+  ],
+  "expected_bounds_min": [
+    0.8249660134315491,
+    -1.177363634109497,
+    -1.060603141784668
+  ],
+  "glb_to_z_up_rotation_quaternion_wxyz": [
+    0.7071067811865476,
+    0.7071067811865476,
+    0.0,
+    0.0
+  ],
+  "input_glb": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/glb/SPARK_NavVis_chamber_visual_detail_v001.glb",
+  "input_sha256": "f25a185b108d92d06fc35f4122ecfbcd798233f9af288da6c762bddfd6b39a70",
+  "native_converter": "Isaac Lab MeshConverter / omni.kit.asset_converter",
+  "output_sha256": "ece0b0028de25d0fb18c807e41e7ddca344da9e2bbf39dc0a95368751ead3161",
+  "output_size_bytes": 209621371,
+  "output_usdc": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_visual_detail_v001.usdc",
+  "recenter_translation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "schema": "spark_navvis_native_usdc_conversion_v1",
+  "stripped_physics_entries": [],
+  "validation": {
+    "bounds_max": [
+      14.162540435791016,
+      6.7173829078674325,
+      2.8553705215454106
+    ],
+    "bounds_min": [
+      0.8249660134315491,
+      -1.1773636341094973,
+      -1.0606031417846695
+    ],
+    "default_prim": "/SPARK_NavVis_chamber_visual_detail_v001",
+    "forbidden_physics": [],
+    "meshes": [
+      {
+        "applied_schemas": [
+          "MaterialBindingAPI"
+        ],
+        "faces": 2499811,
+        "prim": "/SPARK_NavVis_chamber_visual_detail_v001/geometry/mesh",
+        "primvars": [
+          {
+            "interpolation": "faceVarying",
+            "name": "displayColor",
+            "type": "color3f[]"
+          },
+          {
+            "interpolation": "constant",
+            "name": "displayOpacity",
+            "type": "float[]"
+          }
+        ],
+        "vertices": 1277407
+      }
+    ],
+    "meters_per_unit": 1.0,
+    "up_axis": "Z"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "bounds_max": [
+    14.161375999450684,
+    6.704738140106201,
+    2.8556642532348633
+  ],
+  "bounds_min": [
+    0.824974775314331,
+    -1.1774837970733643,
+    -1.0641145706176758
+  ],
+  "color_attribute": "Col",
+  "dimensions": [
+    13.336400985717773,
+    7.8822221755981445,
+    3.919778823852539
+  ],
+  "elapsed_seconds": 3.5072321449406445,
+  "input": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/candidates/SPARK_NavVis_chamber_balanced_v001.ply",
+  "label": "balanced",
+  "material": {
+    "metallic": 0.0,
+    "roughness": 0.92,
+    "vertex_color_driven": true
+  },
+  "outputs": [
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/balanced/balanced_overall_chamber.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/balanced/balanced_staircase_area.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/balanced/balanced_pipe_equipment_area.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/balanced/balanced_floor_wall_intersection.png",
+    "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/previews/balanced/balanced_oblique_close.png"
+  ],
+  "render_seconds": {
+    "floor_wall_intersection": 0.37280689901672304,
+    "oblique_close": 0.43106717616319656,
+    "overall_chamber": 0.9941078810952604,
+    "pipe_equipment_area": 0.36812414694577456,
+    "staircase_area": 0.38667494989931583
+  },
+  "schema": "spark_navvis_blender_preview_v1",
+  "triangles": 1199744,
+  "vertices": 619239,
+  "views": {
+    "floor_wall_intersection": {
+      "lens": 50.0,
+      "location": [
+        1.6,
+        -0.7,
+        0.2
+      ],
+      "target": [
+        3.1,
+        5.4,
+        -0.65
+      ]
+    },
+    "oblique_close": {
+      "lens": 52.0,
+      "location": [
+        6.0,
+        -2.7,
+        2.7
+      ],
+      "target": [
+        10.3,
+        2.4,
+        0.2
+      ]
+    },
+    "overall_chamber": {
+      "lens": 46.0,
+      "location": [
+        7.5,
+        -8.5,
+        6.5
+      ],
+      "target": [
+        8.0,
+        3.0,
+        0.35
+      ]
+    },
+    "pipe_equipment_area": {
+      "lens": 52.0,
+      "location": [
+        8.0,
+        0.0,
+        1.8
+      ],
+      "target": [
+        12.1,
+        4.6,
+        0.45
+      ]
+    },
+    "staircase_area": {
+      "lens": 48.0,
+      "location": [
+        8.3,
+        -1.8,
+        1.55
+      ],
+      "target": [
+        11.7,
+        2.9,
+        0.25
+      ]
+    }
+  }
+}

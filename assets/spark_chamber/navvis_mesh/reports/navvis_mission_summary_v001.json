@@ -1,0 +1,157 @@
+{
+  "schema": "spark_navvis_visual_mesh_mission_summary_v1",
+  "source": {
+    "path": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/pointclouds/raw/sparkchamber_ply.ply",
+    "sha256": "174fc7151e8bdc290c5d787b1967a5d3c98327d4a34fc91e92b7fd5214b22280",
+    "size_bytes": 98046578,
+    "encoding": "binary_little_endian",
+    "vertices": 2723495,
+    "faces": 0,
+    "has_rgb": true,
+    "has_alpha": true,
+    "has_normals": true,
+    "estimated_units": "meters",
+    "recenter_translation_m": [0.0, 0.0, 0.0],
+    "bounds_min": [0.8248811960220337, -1.1775211095809937, -1.0646427869796753],
+    "bounds_max": [14.163308143615723, 6.717556476593018, 2.8557136058807373],
+    "median_nearest_neighbor_spacing_m": 0.008750655323792933
+  },
+  "candidates": {
+    "light": {
+      "vertices": 260552,
+      "triangles": 499841,
+      "point_voxel_m": 0.025,
+      "poisson_depth": 9,
+      "density_prune_fraction": 0.02,
+      "support_distance_m": 0.05,
+      "candidate_size_bytes": 19786411,
+      "converted_usdc_size_bytes": 41931076
+    },
+    "balanced": {
+      "selected_for_live_demo": true,
+      "vertices": 619239,
+      "triangles": 1199744,
+      "point_voxel_m": 0.015,
+      "poisson_depth": 10,
+      "density_prune_fraction": 0.015,
+      "support_distance_m": 0.03,
+      "candidate_size_bytes": 47178188,
+      "converted_usdc_size_bytes": 100621820
+    },
+    "detail": {
+      "selected_for_offline_rendering": true,
+      "vertices": 1277220,
+      "triangles": 2499814,
+      "point_voxel_m": 0.01,
+      "poisson_depth": 11,
+      "density_prune_fraction": 0.01,
+      "support_distance_m": 0.02,
+      "candidate_size_bytes": 97636130,
+      "converted_usdc_size_bytes": 209621371
+    }
+  },
+  "selected_artifacts": {
+    "blend": {
+      "path": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/blender/SPARK_NavVis_chamber_visual_v001.blend",
+      "sha256": "26f3232893f54f28042d3e21f61dd39e19bbdfcc37aee9913626fbf359f18faf"
+    },
+    "glb": {
+      "path": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/glb/SPARK_NavVis_chamber_visual_v001.glb",
+      "sha256": "16c45cf0a04d86e7aa17e106bf5b3cba53174464aa0d13ee763c24e1a4caa139"
+    },
+    "usdc": {
+      "path": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_visual_v001.usdc",
+      "sha256": "b1e6fc584d5b2204b3cb6638e9c558044b7eea8067f683346c71dcc2b0cb1fd5",
+      "visual_only": true,
+      "collision_authored": false,
+      "rigid_body_authored": false,
+      "mass_authored": false
+    },
+    "alignment_layer": {
+      "path": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_aligned_v001.usda",
+      "sha256": "b24465c833c7feb8aa894267b82142b8c7ea6b14119bbeb06c9e5cb2b6c233ef",
+      "transform": "identity",
+      "manual_alignment_required": true
+    },
+    "v003_stage": {
+      "path": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003.usda",
+      "sha256": "6e2342be2ec6ccb1f0f84261e1411024b5ff34df04cf0e98077177f1c69883d3",
+      "physics_base": "spark_b2_locomotion_eval_v002.usda",
+      "legacy_scan_hidden": "/World/SPARKSource/scanverse1clean",
+      "navvis_prim": "/World/NavVisVisual"
+    }
+  },
+  "clean_render_benchmarks": {
+    "settings": {
+      "resolution": [1280, 720],
+      "warmup_frames": 40,
+      "measure_frames": 240,
+      "competing_gpu_compute_process": false
+    },
+    "v002_legacy": {
+      "stage_load_s": 3.2751516778953373,
+      "application_update_fps": 146.8898568921199,
+      "process_gpu_after_load_mib": 2581,
+      "process_gpu_after_render_mib": 2931
+    },
+    "v003_light": {
+      "stage_load_s": 3.3026963979937136,
+      "application_update_fps": 140.2661270060242,
+      "process_gpu_after_load_mib": 2609,
+      "process_gpu_after_render_mib": 2995
+    },
+    "v003_balanced": {
+      "stage_load_s": 3.4853165049571544,
+      "application_update_fps": 147.10163515379844,
+      "process_gpu_after_load_mib": 2676,
+      "process_gpu_after_render_mib": 2982
+    },
+    "v003_detail": {
+      "stage_load_s": 3.6852803940419108,
+      "application_update_fps": 138.38864445592142,
+      "process_gpu_after_load_mib": 2826,
+      "process_gpu_after_render_mib": 3065
+    }
+  },
+  "physics_equivalence": {
+    "v002_rtf": 1.3464607373378696,
+    "v003_balanced_rtf": 1.3583792332670515,
+    "duration_s": 5.0,
+    "identical_final_displacement": true,
+    "identical_mean_body_velocity": true,
+    "identical_tracking_error": true,
+    "identical_yaw_drift": true,
+    "identical_saturation_counts": true
+  },
+  "demo_validation": {
+    "keyboard": {
+      "status": "pass",
+      "artifact": "/home/fawzi/robot_lab/results/b2_policy_eval/navvis_v003/keyboard_smoke_v003_balanced_authoritative_v002.json",
+      "forward": true,
+      "stop": true,
+      "yaw": true,
+      "reset": true,
+      "fall": false
+    },
+    "scripted": {
+      "status": "pass",
+      "artifact": "/home/fawzi/robot_lab/results/b2_policy_eval/navvis_v003/scripted_demo_v003_balanced_cuda_authoritative_v002.json",
+      "headless_rtf": 1.448968995364563,
+      "completed_risers": 7,
+      "stable_landing": true,
+      "completion_sim_time_s": 33.0
+    },
+    "chase_video": {
+      "path": "/home/fawzi/robot_lab/results/b2_policy_eval/videos/navvis_v003_scripted_chase/20260812_045859_auto_spark_scene_d0.000_seed42_cmd_p0.55_p0.00_p0.00-step-0.mp4",
+      "sha256": "dfcb5dd89a9be3e542242e8d69d6930afee89a8792b7088bd87ec3e9326c1e3b",
+      "size_bytes": 7737132,
+      "resolution": [1280, 720],
+      "frames_per_second": 50,
+      "simulated_duration_s": 32.98,
+      "video_run_rtf": 0.5394202184417444,
+      "completed_risers": 7,
+      "stable_landing": true
+    }
+  },
+  "fallback_stage": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v002.usda"
+}

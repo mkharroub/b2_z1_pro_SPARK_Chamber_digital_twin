@@ -1,0 +1,125 @@
+{
+  "results": [
+    {
+      "default_prim": "/World",
+      "errors": [],
+      "legacy_scan_visibility": "invisible",
+      "meters_per_unit": 1.0,
+      "navvis_bounds_max": [
+        14.161612510681152,
+        6.681087017059327,
+        2.855348110198975
+      ],
+      "navvis_bounds_min": [
+        0.8252125978469849,
+        -1.1770565509796145,
+        -1.0600423812866226
+      ],
+      "navvis_forbidden_physics": [],
+      "navvis_mesh_prims": [
+        "/World/NavVisVisual/Asset/geometry/mesh"
+      ],
+      "navvis_visibility": "inherited",
+      "source_b2_active": false,
+      "stage": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003_light.usda",
+      "stair_collision_valid": true,
+      "up_axis": "Z",
+      "used_layers": [
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/CAD/SolarPanelFrame.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/CAD/StairsV1.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/clean_blender/LAIKA gas compressor v3.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/clean_blender/scanverse1clean.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/collisions/stairs_collision_v002.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_aligned_light_v001.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_visual_light_v001.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/finalscenenew.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v002.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003_light.usda",
+        "/home/fawzi/robot_lab/https:/omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/B2/b2.usd",
+        "/home/fawzi/robot_lab/https:/omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/B2/b2/configuration.usd",
+        "anon:0x562e47155800:spark_b2_locomotion_eval_v003_light-session.usda"
+      ]
+    },
+    {
+      "default_prim": "/World",
+      "errors": [],
+      "legacy_scan_visibility": "invisible",
+      "meters_per_unit": 1.0,
+      "navvis_bounds_max": [
+        14.161375999450684,
+        6.704738140106202,
+        2.8556642532348637
+      ],
+      "navvis_bounds_min": [
+        0.824974775314331,
+        -1.1774837970733645,
+        -1.0641145706176773
+      ],
+      "navvis_forbidden_physics": [],
+      "navvis_mesh_prims": [
+        "/World/NavVisVisual/Asset/geometry/mesh"
+      ],
+      "navvis_visibility": "inherited",
+      "source_b2_active": false,
+      "stage": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003.usda",
+      "stair_collision_valid": true,
+      "up_axis": "Z",
+      "used_layers": [
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/CAD/SolarPanelFrame.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/CAD/StairsV1.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/clean_blender/LAIKA gas compressor v3.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/clean_blender/scanverse1clean.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/collisions/stairs_collision_v002.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_aligned_v001.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_visual_v001.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/finalscenenew.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v002.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003.usda",
+        "/home/fawzi/robot_lab/https:/omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/B2/b2.usd",
+        "/home/fawzi/robot_lab/https:/omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/B2/b2/configuration.usd",
+        "anon:0x562e47259b20:spark_b2_locomotion_eval_v003-session.usda"
+      ]
+    },
+    {
+      "default_prim": "/World",
+      "errors": [],
+      "legacy_scan_visibility": "invisible",
+      "meters_per_unit": 1.0,
+      "navvis_bounds_max": [
+        14.162540435791016,
+        6.7173829078674325,
+        2.8553705215454106
+      ],
+      "navvis_bounds_min": [
+        0.8249660134315491,
+        -1.1773636341094973,
+        -1.0606031417846695
+      ],
+      "navvis_forbidden_physics": [],
+      "navvis_mesh_prims": [
+        "/World/NavVisVisual/Asset/geometry/mesh"
+      ],
+      "navvis_visibility": "inherited",
+      "source_b2_active": false,
+      "stage": "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003_detail.usda",
+      "stair_collision_valid": true,
+      "up_axis": "Z",
+      "used_layers": [
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/CAD/SolarPanelFrame.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/CAD/StairsV1.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/clean_blender/LAIKA gas compressor v3.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/clean_blender/scanverse1clean.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/collisions/stairs_collision_v002.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_aligned_detail_v001.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/assets/spark_chamber/navvis_mesh/usd/SPARK_NavVis_chamber_visual_detail_v001.usdc",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/finalscenenew.usd",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v002.usda",
+        "/home/fawzi/isaac_projects/b2_z1_pro_SPARK_Chamber_digital_twin/isaac/scenes/spark_b2_locomotion_eval_v003_detail.usda",
+        "/home/fawzi/robot_lab/https:/omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/B2/b2.usd",
+        "/home/fawzi/robot_lab/https:/omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/B2/b2/configuration.usd",
+        "anon:0x562e3b171e90:spark_b2_locomotion_eval_v003_detail-session.usda"
+      ]
+    }
+  ],
+  "schema": "spark_navvis_v003_scene_validation_v1"
+}

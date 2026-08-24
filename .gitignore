@@ -3,3 +3,8 @@ __pycache__/
 *.log
 *.tmp
 *.bak
+
+# Oversized local SPARK scan source files - not stored on GitHub
+assets/spark_chamber/pointclouds/exports/SparkChamber_Pointcloud.las
+assets/spark_chamber/pointclouds/raw/SPARK_SLAM200_Master_Full_Color.bin
+assets/spark_chamber/pointclouds/raw/SPARK_SLAM200_Master_Textured_Denoised_Crop.las
